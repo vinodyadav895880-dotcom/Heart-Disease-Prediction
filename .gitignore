@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# MacOS
+.DS_Store
+
+# Package files
+*.egg-info/
+*.egg
+
+# Model files
+model.joblib
+
+# Streamlit cache
+.pytest_cache/
+
+# Logs
+*.log
